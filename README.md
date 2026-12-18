@@ -1,5 +1,5 @@
 
-[Архив ZIP - WinRAR.zip](https://github.com/user-attachments/files/36542210/ZIP.-.WinRAR.zip)
+[Архив Elden Ring Seamless Co-o ZIP - WinRAR.zip](https://github.com/user-attachments/files/36542210/ZIP.-.WinRAR.zip)
 # Elden Ring Seamless Co-op — руководство на русском
 
 Подготовлено Ffask. Здесь собраны шаги установки, пояснения настроек и решение предупреждения об отсутствующем русском переводе.
